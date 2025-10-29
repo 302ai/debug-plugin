@@ -311,3 +311,6 @@ export class DebugProviderPlugin implements ProviderPlugin {
 		}
 	}
 }
+
+// Also export as default for compatibility
+export default DebugProviderPlugin;
